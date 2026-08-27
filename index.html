@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="styles/todo-list.css">
+</head>
+
+<body>
+  <main class="todo-container">
+    <div class="todo-header">
+      <h1>My Tasks</h1>
+      <p>Organize your day and get things done.</p>
+    </div>
+
+    <div class="todo-input-grid">
+      <input
+        type="text"
+        placeholder="What needs to be done?"
+        class="js-name-input name-input"
+      >
+
+      <input
+        type="date"
+        class="js-due-date-input due-date-input"
+      >
+
+      <button class="add-todo-button js-add-todo-button">
+        Add Task
+      </button>
+    </div>
+
+    <div class="js-todo-list todo-list"></div>
+
+    <p class="empty-message js-empty-message">
+      No tasks yet. Add your first task!
+    </p>
+  </main>
+
+  <script src="scripts/todo-list.js"></script>
+</body>
+</html>
